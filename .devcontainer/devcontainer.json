@@ -1,0 +1,9 @@
+{
+  "name": "Sanctions screening service",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "postCreateCommand": "pip install -r requirements-dev.txt && python -m pytest -q",
+  "forwardPorts": [8000],
+  "secrets": {
+    "TENSORUST_FEED_API_KEY": { "description": "Optional. Full screen with OFAC, owned affiliates and US subsidiaries: https://tensorust.com/restricted-parties?channel=codespaces&utm_source=template-screening" }
+  }
+}
