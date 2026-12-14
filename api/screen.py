@@ -25,7 +25,10 @@ UPGRADE = "https://tensorust.com/restricted-parties?channel=template-screening&u
 TTL = 3600
 
 SUFFIXES = {"co", "company", "corp", "corporation", "inc", "incorporated", "ltd", "limited", "llc", "plc", "group",
-            "holdings", "holding", "sa", "ag", "gmbh", "bv", "nv", "srl", "spa", "pte", "pty", "kk", "the", "and", "of"}
+            "holdings", "holding", "sa", "ag", "gmbh", "bv", "nv", "srl", "spa", "pte", "pty", "kk", "the", "and", "of",
+            # generic descriptors that do not identify a company on their own
+            "technology", "technologies", "tech", "communications", "communication", "digital", "international", "usa", "us",
+            "americas", "operations", "networks", "network", "electronics", "systems"}
 
 _cache: dict = {"at": 0.0, "records": []}
 
